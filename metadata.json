@@ -1,0 +1,6 @@
+{
+  "name": "Reading Flex",
+  "description": "An African digital storytelling platform celebrating original stories across six genres with a dark-and-gold editorial reading experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
